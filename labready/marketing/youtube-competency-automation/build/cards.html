@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Video cards</title>
+<style>
+    :root { --ink:#0b1f2e; --slate:#3f5566; --muted:#5f7482; --line:#dde6ec; --bg:#f5f8fa; --brand:#0e7490; --brand-soft:#e0f2f7; --accent:#16a34a; --warn:#b45309; --danger:#b91c1c; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html, body { width:1280px; height:720px; overflow:hidden; font-family:Inter, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); }
+    body { background:radial-gradient(1200px 700px at 85% -10%, #d7eef5 0%, var(--bg) 55%); }
+    .scene { display:none; position:absolute; inset:0; padding:70px 90px; }
+    .on { display:block; }
+    .logo { display:flex; align-items:center; gap:12px; font-weight:800; font-size:26px; }
+    .logo b { display:grid; place-items:center; width:44px; height:44px; border-radius:11px; background:#0f8a6c; color:#fff; font-size:18px; }
+    .logo span { color:var(--brand); }
+    .fade { opacity:0; animation:in .7s ease forwards; }
+    @keyframes in { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+    h1 { font-size:66px; line-height:1.06; letter-spacing:-1.5px; margin-top:70px; max-width:1000px; }
+    h1 em { font-style:normal; color:var(--brand); }
+    .sub { font-size:26px; color:var(--slate); margin-top:26px; max-width:900px; line-height:1.4; }
+    .strip { position:absolute; left:90px; right:90px; bottom:70px; display:flex; gap:14px; }
+    .chip { background:#fff; border:1px solid var(--line); border-radius:999px; padding:10px 20px; font-size:18px; font-weight:600; color:var(--slate); }
+    .chip.red { color:var(--danger); border-color:#fecaca; background:#fff5f5; }
+    h2 { font-size:44px; letter-spacing:-0.8px; margin-top:34px; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px 26px; margin-top:34px; }
+    .m { display:flex; gap:18px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 22px; font-size:23px; font-weight:600; }
+    .m i { font-style:normal; display:grid; place-items:center; flex:none; width:44px; height:44px; border-radius:50%; background:var(--brand-soft); color:var(--brand); font-weight:800; }
+    .note { margin-top:30px; font-size:24px; color:var(--slate); line-height:1.45; }
+    .note b { color:var(--ink); }
+    .math { display:flex; gap:22px; align-items:center; margin-top:26px; font-size:30px; font-weight:800; }
+    .math .box { background:var(--ink); color:#fff; border-radius:14px; padding:14px 22px; }
+    .math .box.hot { background:var(--danger); }
+    .steps { margin-top:40px; display:grid; gap:14px; }
+    .s { display:flex; gap:18px; align-items:center; font-size:28px; font-weight:700; }
+    .s i { font-style:normal; display:grid; place-items:center; width:40px; height:40px; border-radius:50%; background:var(--accent); color:#fff; font-size:20px; }
+    .cta { position:absolute; right:90px; bottom:80px; width:470px; background:var(--ink); color:#fff; border-radius:22px; padding:34px 36px; }
+    .cta p { font-size:20px; color:#b8c7d1; line-height:1.4; }
+    .cta .big { font-size:34px; font-weight:800; color:#fff; margin-bottom:12px; }
+    .cta .url { margin-top:20px; display:inline-block; background:var(--accent); color:#fff; font-weight:800; font-size:24px; padding:12px 22px; border-radius:12px; }
+    .foot { position:absolute; left:90px; bottom:40px; font-size:15px; color:var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- Scene 1: hook / title (17 s) -->
+<section class="scene" id="s1">
+    <div class="logo fade"><b>LR</b>LabReady <span>Pro</span></div>
+    <h1 class="fade" style="animation-delay:.4s">How to automate <em>lab competency tracking</em> without spreadsheets</h1>
+    <p class="sub fade" style="animation-delay:1.2s">Scheduling, evidence, sign-off, reminders and the inspection packet, shown step by step in a working lab system.</p>
+    <div class="strip">
+        <span class="chip red fade" style="animation-delay:3.5s">Chasing signatures</span>
+        <span class="chip red fade" style="animation-delay:4.8s">Hunting for quiz scores</span>
+        <span class="chip red fade" style="animation-delay:6.2s">Who is overdue?</span>
+    </div>
+</section>
+
+<!-- Scene 2: the six methods (30 s) -->
+<section class="scene" id="s2">
+    <div class="logo fade"><b>LR</b>LabReady <span>Pro</span></div>
+    <h2 class="fade" style="animation-delay:.3s">Per person, per test system: six assessment methods</h2>
+    <div class="grid">
+        <div class="m fade" style="animation-delay:4.6s"><i>1</i>Direct observation of routine testing</div>
+        <div class="m fade" style="animation-delay:6.6s"><i>2</i>Monitoring and reporting of results</div>
+        <div class="m fade" style="animation-delay:7.9s"><i>3</i>Review of worksheets, QC, PT and maintenance records</div>
+        <div class="m fade" style="animation-delay:9.0s"><i>4</i>Maintenance and function checks</div>
+        <div class="m fade" style="animation-delay:10.6s"><i>5</i>Blind or previously analysed samples</div>
+        <div class="m fade" style="animation-delay:12.8s"><i>6</i>Problem-solving skills</div>
+    </div>
+    <p class="note fade" style="animation-delay:14.6s">New hires: generally <b>twice in the first year</b>, then <b>every year</b>.</p>
+    <div class="math fade" style="animation-delay:19.5s">
+        <span class="box">8 techs</span>×<span class="box">3 test systems</span>=<span class="box hot">dozens of signed records a year</span>
+    </div>
+    <p class="foot">Summary in our own words. Follow the requirements of your own accreditor.</p>
+</section>
+
+<!-- Scene 9: call to action (20 s) -->
+<section class="scene" id="s9">
+    <div class="logo fade"><b>LR</b>LabReady <span>Pro</span></div>
+    <h2 class="fade" style="animation-delay:.3s">Competency tracking that runs itself</h2>
+    <div class="steps">
+        <div class="s fade" style="animation-delay:2.4s"><i>1</i>Schedule in bulk</div>
+        <div class="s fade" style="animation-delay:3.6s"><i>2</i>Evidence in one place</div>
+        <div class="s fade" style="animation-delay:4.9s"><i>3</i>Signed, stamped and locked</div>
+        <div class="s fade" style="animation-delay:6.0s"><i>4</i>Automatic weekly reminders</div>
+        <div class="s fade" style="animation-delay:7.4s"><i>5</i>Inspection packet in one click</div>
+    </div>
+    <div class="cta fade" style="animation-delay:9.5s">
+        <div class="big">Now taking pilot labs</div>
+        <p>Built by a laboratory professional with 40 years at the bench. No patient data is ever stored.</p>
+        <span class="url">labreadypro.com</span>
+    </div>
+</section>
+
+<script>
+    const id = new URLSearchParams(location.search).get('s') || 's1';
+    document.getElementById(id).classList.add('on');
+</script>
+</body>
+</html>
