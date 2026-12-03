@@ -2,6 +2,7 @@
 
 **File:** `labready-competency-tracking.mp4` (1080p, 30 fps, 3:06, -14 LUFS). Not in git: rebuild with `build/` or use the copy sent in chat.
 **Thumbnail:** `thumbnail.png` (1280×720)
+**Uploaded:** https://www.youtube.com/watch?v=khGhfUJsmGI (unlisted, FlowMax + VeyraMax channel, uploaded 2026-12-03). Flip to Public in YouTube Studio when ready.
 **Landing page:** https://labreadypro.com/competency/ (built for this video: offer, pricing, demo link, pilot form)
 
 ## The revenue path
@@ -79,7 +80,7 @@ lab competency assessment, competency tracking, laboratory competency, six eleme
 
 - Category: Education. Audience: not made for kids.
 - End screen from 2:50 (the end card leaves the left half clear): one "Best for viewer" video and a subscribe button. Add a link element to the landing page if your channel is in the YouTube Partner Program; if not, the description and pinned comment carry the link.
-- Once uploaded, paste the video ID into `YOUTUBE_ID` in `competency/index.html` so the landing page plays the video instead of the poster.
+- `YOUTUBE_ID` in `competency/index.html` is set to `khGhfUJsmGI`, so the landing page embeds the video.
 
 ## Before you publish
 
