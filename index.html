@@ -644,7 +644,11 @@
         document.getElementById('pilotForm').addEventListener('submit', async function (e) {
             e.preventDefault();
             const data = Object.fromEntries(new FormData(this).entries());
-            data.source = "labready_landing";
+            // Attribute the lead: ?src= or utm_source:utm_campaign from this visit, else the default (max 50 chars).
+            const q = new URLSearchParams(location.search);
+            let src = q.get('src') || [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean).join(':');
+            try { src = src || sessionStorage.getItem('lr_src') || ''; } catch (err) { /* ignore */ }
+            data.source = (src || "labready_landing").replace(/[^\w:.\-]/g, '').slice(0, 50);
             try {
                 const res = await fetch(`${SUPABASE_URL}/rest/v1/labready_pilot_requests`, {
                     method: "POST",

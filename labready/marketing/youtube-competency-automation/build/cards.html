@@ -36,7 +36,7 @@
     .cta { position:absolute; right:90px; bottom:80px; width:470px; background:var(--ink); color:#fff; border-radius:22px; padding:34px 36px; }
     .cta p { font-size:20px; color:#b8c7d1; line-height:1.4; }
     .cta .big { font-size:34px; font-weight:800; color:#fff; margin-bottom:12px; }
-    .cta .url { margin-top:20px; display:inline-block; background:var(--accent); color:#fff; font-weight:800; font-size:24px; padding:12px 22px; border-radius:12px; }
+    .cta .url { margin-top:20px; display:inline-block; background:var(--accent); color:#fff; font-weight:800; font-size:22px; padding:12px 22px; border-radius:12px; }
     .foot { position:absolute; left:90px; bottom:40px; font-size:15px; color:var(--muted); }
 </style>
 </head>
@@ -85,13 +85,20 @@
         <div class="s fade" style="animation-delay:7.4s"><i>5</i>Inspection packet in one click</div>
     </div>
     <div class="cta fade" style="animation-delay:9.5s">
-        <div class="big">Now taking pilot labs</div>
-        <p>Built by a laboratory professional with 40 years at the bench. No patient data is ever stored.</p>
-        <span class="url">labreadypro.com</span>
+        <div class="big">Free 60-day pilot</div>
+        <p>Founding labs: 60 days free, launch pricing locked in. Built by a lab professional with 40 years at the bench. No patient data stored.</p>
+        <span class="url">labreadypro.com/competency</span>
     </div>
 </section>
 
+<!-- Lower-third CTA overlay, rendered on a transparent page (?s=lt) -->
+<section class="scene" id="lt" style="padding:0">
+    <div style="position:absolute;right:28px;bottom:26px;display:flex;align-items:center;gap:12px;background:#0b1f2e;color:#fff;border-radius:14px;padding:12px 18px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:20px;font-weight:700">
+        <span style="background:#16a34a;border-radius:8px;padding:4px 10px">FREE 60-DAY PILOT</span>labreadypro.com/competency
+    </div>
+</section>
 <script>
+    if (location.search.includes('s=lt')) document.documentElement.style.background = document.body.style.background = 'transparent';
     const id = new URLSearchParams(location.search).get('s') || 's1';
     document.getElementById(id).classList.add('on');
 </script>
