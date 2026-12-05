@@ -10,7 +10,7 @@
 - **Commit / push**: save a snapshot of changes (commit) and upload it to GitHub (push).
 
 ## Files
-- `.claude/agents/conversion-system-builder.md` - instructions for the conversion-system builder agent (lead magnet, CTA, emails, friction check). Edit only to change how that agent behaves.
+- `.claude/agents/conversion-system-builder.md` - instructions for the conversion-system builder agent agent 4: lead magnet, CTA, emails, friction check; scores items 5-6 in review. Edit only to change how that agent behaves.
 - `.claude/agents/market-signal-researcher.md` - agent 1: researches demand and audience, returns a sourced Market Signal Brief. Only agent allowed to search the web.
 - `.claude/agents/offer-architect.md` - agent 2: builds positioning, offer, ladder, mechanism, proof and objections; scores items 1-4 in review.
 - `.claude/agents/content-angle-strategist.md` - agent 3: title, hook, retention map, screen-recording beats; scores item 7 in review.
