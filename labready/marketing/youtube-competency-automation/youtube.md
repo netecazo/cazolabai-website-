@@ -2,7 +2,7 @@
 
 **File:** `labready-competency-tracking.mp4` (1080p, 30 fps, 3:06, -14 LUFS). Not in git: rebuild with `build/` or use the copy sent in chat.
 **Thumbnail:** `thumbnail.png` (1280×720)
-**Uploaded:** https://www.youtube.com/watch?v=khGhfUJsmGI (unlisted, FlowMax + VeyraMax channel, uploaded 2026-12-03). Flip to Public in YouTube Studio when ready.
+**Uploaded:** https://www.youtube.com/watch?v=khGhfUJsmGI (FlowMax + VeyraMax channel; uploaded unlisted and made public on 2026-12-03).
 **Landing page:** https://labreadypro.com/competency/ (built for this video: offer, pricing, demo link, pilot form)
 
 ## The revenue path
