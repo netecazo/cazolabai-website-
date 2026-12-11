@@ -1,0 +1,19 @@
+# Internal files: kept in git, never served on the website.
+# Pages fetch labready/content/*.md and the marketing thumbnail, so those stay public.
+
+# Claude Code agents, commands and notes
+.claude
+build-notes.md
+README.md
+
+# Business and sales material
+labready/BUSINESS-PLAN.md
+sales
+
+# Video production docs and build scripts (thumbnail.png stays public)
+labready/marketing/**/*.md
+labready/marketing/**/build
+
+# Back-end source and tooling
+labready/supabase
+labready/tools
